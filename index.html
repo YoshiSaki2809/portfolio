@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Danish Nizam</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.w3schools.com/lib/w3.js"></script>
+   
+</head>
+<body>
+
+    <!-- Sidebar with image -->
+    <nav class="w3-sidebar w3-hide-medium w3-hide-small" style="width:40%">
+        <div class="bgimg"></div>
+    </nav>
+
+    <!-- Sidebar Navigation-->
+    <nav class="w3-sidebar w3-black w3-animate-right w3-xxlarge"
+         style= "padding-top: 150px; right: 0; z-index: 2"
+         id="mySidebar">
+        <a href="javascript:void(0)" onclick="closeNav()"
+           class="w3-button w3-black w3-xxxlarge w3-display-topright"
+           style="padding:0 12px;">
+            <i class="fa fa-remove"></i>
+        </a>
+        <div class="w3-bar-block w3-center">
+            <a href="#home" class="w3-bar-item w3-button w3-text-grey w3-hover-black" onclick="closeNav()">Home</a>
+            <a href="#portfolio" class="w3-bar-item w3-button w3-text-grey w3-hover-black" onclick="closeNav()">Portfolio</a>
+            <a href="#about" class="w3-bar-item w3-button w3-text-grey w3-hover-black" onclick="closeNav()">About</a>
+            <a href="#contact" class="w3-bar-item w3-button w3-text-grey w3-hover-black" onclick="closeNav()">Contact</a>
+            
+            <a href="javascript:void(0)"
+               class="w3-bar-item w3-button w3-text-grey w3-hover-black"
+               onclick="toggleDarkMode(); closeNav()">🌙 Dark Mode
+            </a>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="w3-main w3-padding-large" style="margin-left:40%">
+
+        <!-- Menu icon to open sidebar -->
+        <span class="w3-button w3-top w3-white w3-xxlarge w3-text-grey w3-hover-text-black"
+              style="width:auto;right:0;" onclick="openNav()" aria-label="Open navigation menu">
+            <i class="fa fa-bars" title="Open Menu"></i>
+        </span>
+
+        <!-- Header -->
+        <header class="w3-container w3-center" style="padding:128px 16px" id="home">
+            <h1 class="w3-jumbo"><b>Danish Nizam</b></h1>
+            <p>Software Engineer, Web Designer and Game Addicted.</p>
+
+            <!-- Responsive Images -->
+            <img src="image/Danish.jpg" alt="Profile picture" class="w3-image w3-hide-medium w3-hide-small w3-round" style="display:block;width:50%;margin:auto;">
+            <img src="image/Danish.jpg" alt="Profile picture" class="w3-image w3-hide-large w3-hide-small w3-round" style="display:block;width:60%;margin:auto;">
+            <img src="image/Danish.jpg" alt="Profile picture" class="w3-image w3-hide-large w3-hide-medium w3-round" style="display:block;width:100%;margin:auto;">
+
+            <a href="image/gorilla.jpg" target="_blank" class="w3-button w3-light-grey w3-padding-large w3-margin-top">
+                <i class="fa fa-download"></i> View Resume
+            </a>
+
+        </header>
+
+        <!-- Portfolio Section -->
+        <div class="w3-row-padding" style="margin:0 -16px" id="portfolio">
+            <div class="w3-half">
+                <div class="portfolio-item">
+                    <img src="image/Danish1.jpeg" alt="FYP exhibition">
+                    <div class="caption">FYP Exhibition</div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="image/Danish2.jpeg" alt="Me as a scammer">
+                    <div class="caption">Scammer</div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="image/Danish3.jpeg" alt="Ganu Kite">
+                    <div class="caption">Ganu Kite</div>
+                </div>
+            </div>
+
+            <div class="w3-half">
+                <div class="portfolio-item">
+                    <img src="image/Danish4.jpeg" alt="With Abe Kimi">
+                    <div class="caption">With Abe Kimi</div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="image/Danish5.jpeg" alt="CS253C boys">
+                    <div class="caption">CS253C Boys</div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="image/Danish6.jpeg" alt="Drawbridge">
+                    <div class="caption">Drawbridge</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Single large portfolio item -->
+        <div class="portfolio-item single">
+            <img src="image/Danish7.jpeg" alt="Before FYP exhibition">
+            <div class="caption">Before FYP Exhibition</div>
+        </div>
+
+
+        <!-- About Section -->
+        <div class="w3-content w3-justify w3-text-grey w3-padding-32 section" id="about">
+            <h2>About</h2>
+            <hr class="w3-opacity">
+            <p>
+                I'm currently doing my internship for my degree. I am addicted to 4 games: <b>Mobile Legends, PUBG Mobile, Wuthering Waves, and COC.</b>
+                Due to my excessive gaming, I recently "unlocked" (lol) a hidden skill called "sleep deprivation" where I only get <b>mostly 4 hours of sleep daily</b>.
+                My body wants to rest, but my brain is working <b>OVER TIME</b>
+            </p>
+            <h3 class="w3-padding-16">My Skills</h3>
+            <p class="w3-wide">⚔️ Assassin / 🧙 Mage / 🎯 Marksman</p>
+            <div class="w3-light-grey">
+                <div class="w3-container w3-center w3-padding-small w3-dark-grey" style="width:95%">95%</div>
+            </div>
+            <p class="w3-wide">🛡️ Fighter / 🐉 Tank</p>
+            <div class="w3-light-grey">
+                <div class="w3-container w3-center w3-padding-small w3-dark-grey" style="width:85%">85%</div>
+            </div>
+            <p class="w3-wide">🤝 Support</p>
+            <div class="w3-light-grey">
+                <div class="w3-container w3-center w3-padding-small w3-dark-grey" style="width:60%">60%</div>
+            </div><br>
+
+            <div class="w3-row w3-center w3-dark-grey w3-padding-16 w3-section">
+                <div class="w3-quarter w3-section">
+                    <span class="w3-xlarge">500+</span><br>MVP
+                </div>
+                <div class="w3-quarter w3-section">
+                    <span class="w3-xlarge">95+</span><br>Maniac
+                </div>
+                <div class="w3-quarter w3-section">
+                    <span class="w3-xlarge">50+</span><br>Savage
+                </div>
+                <div class="w3-quarter w3-section">
+                    <span class="w3-xlarge">∞</span><br>KS member
+                </div>
+            </div>
+
+            <a href="image/gorilla.jpg" target="_blank" class="w3-button w3-light-grey w3-padding-large w3-margin-top">
+                <i class="fa fa-download"></i> View Resume
+            </a>
+
+
+
+            <!-- Post Section (Instagram link) -->
+            <div class="w3-padding-32 w3-content w3-text-grey" id="post">
+                <h2>Check out my post please</h2>
+                <hr class="w3-opacity">
+                <div class="w3-section">
+                    <p>
+                        <a href="https://www.instagram.com/p/DOKvaNFEr8ahaRTE4J3ysiWQqRuZ0V4r1QItbQ0/" target="_blank" style="text-decoration:none; color:inherit;">
+                            <i class="fa fa-instagram fa-fw w3-xxlarge w3-margin-right"></i> LATEST POST
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Contact Section -->
+        <div class="w3-padding-32 w3-content w3-text-grey" id="contact" style="margin-bottom:64px">
+            <h2>Contact Me</h2>
+            <hr class="w3-opacity">
+
+            <div class="w3-section">
+                <p><i class="fa fa-map-marker fa-fw w3-xxlarge w3-margin-right"></i> Johor/Melaka</p>
+                <p><i class="fa fa-phone fa-fw w3-xxlarge w3-margin-right"></i> Phone: 010-6540605</p>
+                <p><i class="fa fa-envelope fa-fw w3-xxlarge w3-margin-right"></i> Email: muhammaddanishmohdnizam@gmail.com</p>
+            </div>
+
+            <img src="image/UiTM.jpg" class="w3-image w3-greyscale" alt="UiTM jasin" style="width:100%;margin:32px 0">
+
+            <p>Lets get in touch. Send me a message:</p>
+            <form id="contactForm" action="https://formspree.io/f/meorjydb" method="POST">
+                <input type="hidden" name="_subject" value="New message from Portfolio">
+
+                <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Name" required name="name"></p>
+                <p><input class="w3-input w3-padding-16 w3-border" type="email" placeholder="Email" required name="email"></p>
+                <p><input class="w3-input w3-padding-16 w3-border" type="text" placeholder="Subject" required name="subject"></p>
+                <p><textarea class="w3-input w3-padding-16 w3-border" placeholder="Message" required name="message"></textarea></p>
+                <p>
+                    <button class="w3-button w3-light-grey w3-padding-large" type="submit">
+                        <i class="fa fa-paper-plane"></i> SEND MESSAGE
+                    </button>
+                </p>
+            </form>
+
+            <p id="formStatus" style="text-align:center; color: green; font-weight: bold;"></p>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="w3-container w3-padding-64 w3-light-grey w3-center w3-opacity w3-xlarge" style="margin:-24px">
+            <i class="fa fa-facebook-official w3-hover-opacity"></i>
+            <i class="fa fa-instagram w3-hover-opacity"></i>
+            <i class="fa fa-snapchat w3-hover-opacity"></i>
+            <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+            <i class="fa fa-twitter w3-hover-opacity"></i>
+            <i class="fa fa-linkedin w3-hover-opacity"></i>
+            <p class="w3-medium">Made by : Danish </p>
+        </footer>
+
+    </div>
+
+    <script>
+        // Open and close sidebar
+        function openNav() {
+            document.getElementById("mySidebar").style.width = "60%";
+            document.getElementById("mySidebar").style.display = "block";
+        }
+        function closeNav() {
+            document.getElementById("mySidebar").style.display = "none";
+        }
+
+        //Dark Mode
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark-mode");
+        }
+
+        //Email message
+        const form = document.getElementById("contactForm");
+        const status = document.getElementById("formStatus");
+
+        form.addEventListener("submit", async function (event) {
+            event.preventDefault();
+            const data = new FormData(form);
+            try {
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: data, // <-- comma instead of semicolon
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (response.ok) {
+                    status.textContent = "✅ Message sent! I'll get back to you soon.";
+                    form.reset();
+                } else {
+                    status.textContent = "❌ Oops! Ada benda x betul";
+                }
+            } catch (error) {
+                status.textContent = "❌ Xleh hantar, masalah line";
+            }
+        });
+    </script>
+
+</body>
+</html>
